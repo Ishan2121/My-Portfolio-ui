@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ishan Chamoli | Product Designer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            /* I've updated the background to the new image you provided. */
+            background-image: url('https://img.freepik.com/free-vector/sky-background-video-conferencing_23-2148639325.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #1f2937; /* Darker text for readability */
+        }
+        .nav-link {
+             @apply text-gray-700 hover:text-gray-900 transition-colors duration-300 font-medium;
+        }
+        .project-card {
+            @apply rounded-xl p-8 md:p-10 transition-all duration-300;
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .project-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        .card-link {
+            @apply text-blue-600 font-semibold inline-block mt-6 hover:text-blue-800 transition-colors duration-300 cursor-pointer;
+        }
+        .page {
+            display: none;
+        }
+        .page.active {
+            display: block;
+        }
+        .content-wrapper {
+             background-color: rgba(255, 255, 255, 0.6);
+             backdrop-filter: blur(5px);
+             @apply rounded-2xl shadow-lg my-8;
+        }
+        .case-study-content {
+             background-color: rgba(255, 255, 255, 0.85);
+             backdrop-filter: blur(10px);
+             @apply rounded-2xl shadow-lg p-8 md:p-16;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="max-w-6xl mx-auto px-6">
+        <!-- Header -->
+        <header id="header" class="py-8 flex justify-between items-center">
+            <a href="#" class="text-lg font-bold text-gray-900 page-link" data-page-target="main-page">Ishan Chamoli</a>
+            <nav class="hidden md:flex space-x-8 bg-white/70 backdrop-blur-md px-6 py-3 rounded-full shadow-sm">
+                <a href="#work" class="nav-link page-link" data-page-target="main-page">Work</a>
+                <a href="#about" class="nav-link page-link" data-page-target="main-page">About</a>
+                <a href="https://www.linkedin.com/in/ishan-chamoli-7015a9246/" target="_blank" rel="noopener noreferrer" class="nav-link">LinkedIn</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+                <svg class="w-6 h-6 text-gray-900" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" stroke="currentColor">
+                    <path d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </header>
+         <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden pb-4 mt-4 bg-white/80 backdrop-blur-md rounded-lg">
+            <a href="#work" class="block py-2 px-4 nav-link page-link" data-page-target="main-page">Work</a>
+            <a href="#about" class="block py-2 px-4 nav-link page-link" data-page-target="main-page">About</a>
+            <a href="https://www.linkedin.com/in/ishan-chamoli-7015a9246/" target="_blank" rel="noopener noreferrer" class="block py-2 px-4 nav-link">LinkedIn</a>
+        </div>
+
+        <!-- Main Page Content -->
+        <main id="main-page" class="page active">
+            <div class="content-wrapper p-8 md:p-12">
+                <!-- Hero Section -->
+                <section id="hero" class="py-12 md:py-20 grid md:grid-cols-5 gap-8 md:gap-12 items-center">
+                    <div class="md:col-span-3">
+                        <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4 leading-tight">
+                            Hi, I'm Ishan Chamoli 👋
+                        </h1>
+                        <p class="text-lg md:text-xl text-gray-700 leading-relaxed">
+                            I am a Product Designer based in Dehradun, India. I enjoy creating user-centric, delightful, and human experiences. My approach is rooted in observation and a deep understanding of the problem to build solutions that are not only functional but also a pleasure to use.
+                        </p>
+                    </div>
+                    <div class="md:col-span-2">
+                        <img src="https://res.cloudinary.com/dpjdnoqii/image/upload/v1755609147/WhatsApp_Image_2025-08-19_at_18.42.09_28831f43_ffildc.jpg" alt="Ishan Chamoli" class="rounded-xl w-full h-auto shadow-lg object-cover aspect-[4/5]">
+                    </div>
+                </section>
+
+                <!-- Work Section -->
+                <section id="work" class="py-24 md:py-32">
+                    <div class="text-center max-w-2xl mx-auto mb-16">
+                         <h2 class="text-3xl font-bold text-gray-900 mb-4">Selected Work</h2>
+                         <p class="text-lg text-gray-700">Here are a couple of recent projects. They showcase my process of turning complex problems into simple, intuitive, and effective user experiences through a methodical design process.</p>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        
+                        <!-- Project 1: HobbyHive -->
+                        <div class="project-card">
+                            <h3 class="text-2xl font-bold text-gray-900">HobbyHive</h3>
+                            <p class="text-gray-700 mt-2">An EdTech platform to connect students with mentors for live, 1-on-1 creative learning.</p>
+                            <a data-page-target="hobbyhive-page" class="card-link page-link">
+                               View Case Study &rarr;
+                            </a>
+                            <div class="mt-8">
+                                <img class="rounded-lg w-full object-contain" src="https://res.cloudinary.com/dpjdnoqii/image/upload/v1755607622/Screenshot_2025-08-19_181635_c1k9td.png" alt="HobbyHive platform mockup" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e9d5ff/581c87?text=HobbyHive';">
+                            </div>
+                        </div>
+
+                        <!-- Project 2: AvyaYatri -->
+                        <div class="project-card">
+                            <h3 class="text-2xl font-bold text-gray-900">AvyaYatri</h3>
+                            <p class="text-gray-700 mt-2">A trusted platform connecting tourists with verified, local-led adventure activities.</p>
+                            <a data-page-target="avyayatri-page" class="card-link page-link">
+                               View Case Study &rarr;
+                            </a>
+                             <div class="mt-8">
+                                <img class="rounded-lg w-full object-contain" src="https://res.cloudinary.com/dpjdnoqii/image/upload/v1755607752/Screenshot_2025-08-19_181841_eilmbs.png" alt="AvyaYatri website mockup" onerror="this.onerror=null;this.src='https://placehold.co/800x600/dbeafe/1e40af?text=AvyaYatri';">
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- About Me Section (Simplified) -->
+                <section id="about" class="py-16 md:py-24 text-center max-w-3xl mx-auto">
+                     <h2 class="text-3xl font-bold text-gray-900 mb-4">A Bit More About Me</h2>
+                     <p class="text-lg text-gray-700 leading-relaxed">
+                        My design process is driven by a passion for first observing the world and then finding ways to improve it through technology. I enjoy breaking down complex problems into manageable parts and believe the best products come from a clear understanding of the people you're designing for.
+                    </p>
+                     <div class="mt-8 flex justify-center items-center space-x-6">
+                        <a href="https://www.linkedin.com/in/ishan-chamoli-7015a9246/" target="_blank" rel="noopener noreferrer" class="font-medium text-gray-700 hover:text-black transition-colors duration-300">LinkedIn</a>
+                        <a href="https://drive.google.com/file/d/14eFchZ754D-AJpcz1f355uL71P49uq1a/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="font-medium text-gray-700 hover:text-black transition-colors duration-300">Resume</a>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- HobbyHive Case Study Page -->
+        <div id="hobbyhive-page" class="page">
+             <main class="py-12 md:py-20">
+                <div class="case-study-content max-w-4xl mx-auto">
+                    <a href="#work" class="page-link text-gray-600 hover:text-gray-900 mb-12 inline-block" data-page-target="main-page">&larr; Back to all projects</a>
+                    <div class="text-center mb-16">
+                        <h1 class="text-4xl md:text-5xl font-bold text-gray-900">HobbyHive - A Platform for Creative Learning</h1>
+                        <p class="text-lg md:text-xl text-gray-700 mt-4 max-w-3xl mx-auto">An educational technology (EdTech) platform designed to connect students with mentors for live, 1-on-1 classes in creative arts and hobbies.</p>
+                    </div>
+                    <img class="rounded-xl w-full object-cover shadow-lg mb-16" src="https://res.cloudinary.com/dpjdnoqii/image/upload/v1755607622/Screenshot_2025-08-19_181635_c1k9td.png" alt="HobbyHive platform mockup" onerror="this.onerror=null;this.src='https://placehold.co/1200x600/e9d5ff/581c87?text=HobbyHive';">
+                    
+                    <div class="max-w-3xl mx-auto space-y-12 text-lg text-gray-800">
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 border-b pb-8">
+                            <div><h4 class="font-semibold text-gray-500 text-sm uppercase tracking-wider">Role</h4><p class="text-gray-900 mt-1">Lead Product Designer (End-to-End)</p></div>
+                            <div><h4 class="font-semibold text-gray-500 text-sm uppercase tracking-wider">Timeline</h4><p class="text-gray-900 mt-1">1 Week Sprint</p></div>
+                            <div><h4 class="font-semibold text-gray-500 text-sm uppercase tracking-wider">Tools</h4><p class="text-gray-900 mt-1">Figma</p></div>
+                        </div>
+                        <div><h3 class="font-bold text-gray-900 text-2xl mb-3">The Problem</h3><p>The market for extracurricular learning is fragmented, especially for creative hobbies. There is no established, centralized platform that connects young learners with verified mentors for live, personalized instruction, leaving potential talent unexplored.</p></div>
+                        <div><h3 class="font-bold text-gray-900 text-2xl mb-3">The Process & Solution</h3><p>My goal was to design a simple, trustworthy, and interactive platform. The process involved competitive analysis and building an empathetic foundation based on the challenges faced by young learners. The final design prioritized clarity, a frictionless booking process, and an engaging interface.</p></div>
+                        <div><h3 class="font-bold text-gray-900 text-2xl mb-3">Outcome & Lessons Learned</h3><p>The final design featured a powerful search filter, detailed mentor profiles with video intros to build trust, and a secure one-click booking system. The project taught me the importance of designing for two users: the child, who needs an engaging interface, and the parent, who needs to see trust and security.</p></div>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- AvyaYatri Case Study Page -->
+        <div id="avyayatri-page" class="page">
+             <main class="py-12 md:py-20">
+                <div class="case-study-content max-w-4xl mx-auto">
+                    <a href="#work" class="page-link text-gray-600 hover:text-gray-900 mb-12 inline-block" data-page-target="main-page">&larr; Back to all projects</a>
+                    <div class="text-center mb-16">
+                        <h1 class="text-4xl md:text-5xl font-bold text-gray-900">AvyaYatri - A Trusted Platform for Local Adventure Travel</h1>
+                        <p class="text-lg md:text-xl text-gray-700 mt-4 max-w-3xl mx-auto">A website concept designed to connect tourists with verified, local-led adventure activities in regions like Uttarakhand.</p>
+                    </div>
+                    <img class="rounded-xl w-full object-cover shadow-lg mb-16" src="https://res.cloudinary.com/dpjdnoqii/image/upload/v1755607752/Screenshot_2025-08-19_181841_eilmbs.png" alt="AvyaYatri website mockup" onerror="this.onerror=null;this.src='https://placehold.co/1200x600/dbeafe/1e40af?text=AvyaYatri';">
+                    
+                    <div class="max-w-3xl mx-auto space-y-12 text-lg text-gray-800">
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 border-b pb-8">
+                            <div><h4 class="font-semibold text-gray-500 text-sm uppercase tracking-wider">Role</h4><p class="text-gray-900 mt-1">Lead Product Designer (End-to-End)</p></div>
+                            <div><h4 class="font-semibold text-gray-500 text-sm uppercase tracking-wider">Timeline</h4><p class="text-gray-900 mt-1">1 Week Sprint</p></div>
+                            <div><h4 class="font-semibold text-gray-500 text-sm uppercase tracking-wider">Tools</h4><p class="text-gray-900 mt-1">Figma</p></div>
+                        </div>
+                        <div><h3 class="font-bold text-gray-900 text-2xl mb-3">The Problem</h3><p>Travelers often struggle to find authentic local experiences and are exposed to potential scams and unreliable operators due to a lack of transparency. This diminishes trust and safety in the adventure travel market.</p></div>
+                        <div><h3 class="font-bold text-gray-900 text-2xl mb-3">The Process & Solution</h3><p>The primary goal was to build immediate trust while making discovery and booking seamless. The design was built around trust-centered features: a robust guide verification system, transparent pricing with no hidden fees, and authentic user testimonials.</p></div>
+                        <div><h3 class="font-bold text-gray-900 text-2xl mb-3">Outcome & Lessons Learned</h3><p>The result is a design for a centralized and secure platform that empowers both tourists and local guides. This project highlighted how crucial UI design is in communicating credibility through trust signals like security badges, professional profiles, and transparent cost breakdowns.</p></div>
+                    </div>
+                </div>
+            </main>
+        </div>
+        
+        <footer class="text-center py-8 text-gray-500 text-sm mt-16">
+            <p>&copy; 2025 Ishan Chamoli. Inspired by good design.</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const pageLinks = document.querySelectorAll('.page-link');
+            const pages = document.querySelectorAll('.page');
+
+            const showPage = (pageId, anchor) => {
+                pages.forEach(page => {
+                    page.classList.remove('active');
+                });
+                const targetPage = document.getElementById(pageId);
+                if (targetPage) {
+                    targetPage.classList.add('active');
+                    if (anchor) {
+                         const element = document.getElementById(anchor.substring(1));
+                         if (element) {
+                            element.scrollIntoView({ behavior: 'smooth' });
+                         }
+                    } else {
+                        window.scrollTo(0, 0);
+                    }
+                }
+            };
+
+            pageLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const pageId = link.getAttribute('data-page-target');
+                    const anchor = link.getAttribute('href');
+                    showPage(pageId, anchor);
+                });
+            });
+            
+            // --- Mobile Menu Logic ---
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            document.querySelectorAll('#mobile-menu a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
